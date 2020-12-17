@@ -1,6 +1,6 @@
 ## **Welcome to the flash-learning wiki!**
 
-Access the project requirements [here](https://github.com/team-penguin-hackathon/flash-learning/wiki/requirements)
+Access the project requirements [here](https://github.com/team-penguin-hackathon/flash-learning/wiki/Project%20Requirements)
 
 Learn more about Flask [here](https://github.com/team-penguin-hackathon/flash-learning/wiki/Learn-Flask)
 
